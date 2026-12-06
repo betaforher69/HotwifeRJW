@@ -1,18 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>HotwifeRJW</name>
-  <author>betaforher</author>
-  <packageId>betaforher.hotwiferjw</packageId>
-  <supportedVersions><li>1.6</li></supportedVersions>
-  <description>Unified RimWorld 1.6 relationship and personality mod. Features Awakened, Hotwife and Bull traits, global Acceptance, Corruption progression, RJW quirks, and negotiated relationships</description>
+  <name>HotwifeRJW</name><author>betaforher</author><packageId>betaforher.hotwiferjw</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <description>RimWorld 1.7 relationship and personality mod with Hotwife/Bull relationships, witness reactions integrated into ElToro Sex Reactions, Acceptance, Corruption progression, and negotiated relationships.</description>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName></li>
     <li><packageId>rim.job.world</packageId><displayName>RimJobWorld</displayName></li>
     <li><packageId>rjw.quirks</packageId><displayName>RJW Quirks</displayName></li>
-    <li><packageId>abscon.privacy.please</packageId><displayName>Privacy, Please!</displayName></li>
+    <li><packageId>ElToro.SexReaction</packageId><displayName>ElToro Sex Reactions</displayName></li>
+    <li><packageId>ElToro.SexReaction.SI</packageId><displayName>ElToro Sex Reactions - SI</displayName></li>
+    <li><packageId>Ludeon.RimWorld.Ideology</packageId><displayName>Ideology</displayName></li>
+    <li><packageId>rjw.sexperience.ideology</packageId><displayName>RJW Sexperience Ideology</displayName></li>
   </modDependencies>
-  <loadAfter>
-    <li>brrainz.harmony</li><li>rim.job.world</li><li>rjw.quirks</li>
-    <li>abscon.privacy.please</li>
-  </loadAfter>
+  <loadAfter><li>brrainz.harmony</li><li>rim.job.world</li><li>rjw.quirks</li><li>ElToro.SexReaction</li><li>ElToro.SexReaction.SI</li></loadAfter>
 </ModMetaData>
